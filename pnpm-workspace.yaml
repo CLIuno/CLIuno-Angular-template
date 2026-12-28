@@ -4,3 +4,15 @@ allowBuilds:
   lmdb: true
   msgpackr-extract: true
   nx: true
+
+# Security floors for transitive packages whose parents still pin a vulnerable range.
+overrides:
+  # karma, nx and the Angular CLI (dev and build tooling) pin old ranges
+  'minimatch@>=9': ^11.0.10
+  css-what: ^8.1.0
+  domutils: ^4.1.0
+  'semver@7': ^7.8.6
+  'rollup@4': ^4.59.0
+  'terser@5': ^5.51.3
+  'ws@8': ^8.23.0
+  'http-proxy-middleware@4': ^4.2.2
